@@ -1,5 +1,4 @@
 <h1 align="center">
-  <br/>
   <span style="font-size: 1.2rem; color: #666; font-weight: normal;">
     QA Engineer | Manual Testing | Test Automation
   </span>
@@ -32,15 +31,11 @@
 
 ---
 
-## 📈 Статистика GitHub
+## 📊 Статистика активности
 
 <div align="center">
-  
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kettriin&show_icons=true&count_private=true&theme=algolia&hide_border=true&bg_color=00000000)
-  
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kettriin&layout=compact&theme=algolia&hide_border=true&bg_color=00000000&hide=html,css)
-  
-  ![GitHub Streak](https://streak-stats.demolab.com/?user=kettriin&theme=algolia&hide_border=true&background=00000000)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kettriin&theme=github_dark)
 
 </div>
 
@@ -49,21 +44,24 @@
 ## 🏆 Значимые проекты
 
 ### 🧪 [vprokru-tests](https://github.com/kettriin/vprokru-tests)
-Автоматизация тестирования для приложения Впрок
+**Автоматизация тестирования для приложения Впрок**
 - Java, Selenium, JUnit5
 - Page Object Model
 - Allure отчеты
 - Параллельный запуск тестов
 
-### 🔧 Другие проекты
-[Aston-demo tests](https://github.com/kettriin/aston-demo)
+### 📂 Другие проекты
+- Изучение паттернов проектирования тестов
+- Практика REST API тестирования
+- Примеры автотестов на Java
+
 ---
 
 ## 📚 Изучаю сейчас
-- Углубление в Selenium WebDriver
-- Паттерны проектирования для автотестов
-- CI/CD настройка для тестовых проектов
-- Мобильное тестирование
+- **Selenium WebDriver** - углубленное изучение
+- **Паттерны проектирования** для автотестов
+- **CI/CD** настройка для тестовых проектов
+- **Мобильное тестирование**
 
 ---
 
